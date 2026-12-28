@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ace-glory
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 app.py
+    envVars:
+      - key: ADMIN_PASSWORD
+        value: ace33198
+      - key: ACE_MAX_SQUAD
+        value: "50"
+      - key: PYTHON_VERSION
+        value: "3.11.9"
